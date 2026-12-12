@@ -1,0 +1,838 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Tech Explorer | Discover the Future of AI</title>
+
+    <meta name="description"
+        content="Explore the best AI tools, technology tutorials, software reviews and practical artificial intelligence guides.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AI</span>
+                <span>Tech<span class="logo-highlight">Explorer</span></span>
+            </a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navMenu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link active">Home</a>
+
+                <a href="#tools" class="nav-link">AI Tools</a>
+
+                <a href="#articles" class="nav-link">Articles</a>
+
+                <a href="#categories" class="nav-link">Categories</a>
+
+                <a href="#about" class="nav-link">About</a>
+
+                <a href="#contact" class="contact-button">
+    Contact Us
+</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero">
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <div class="hero-label">
+                        <span class="status-dot"></span>
+                        YOUR GUIDE TO ARTIFICIAL INTELLIGENCE
+                    </div>
+
+                    <h1>
+                        Discover the Future of
+                        <span>Artificial Intelligence.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Explore powerful AI tools, discover the latest
+                        technology, and learn how artificial intelligence
+                        can transform the way you work, create and grow.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#tools" class="button button-primary">
+                            Explore AI Tools
+                            <span>→</span>
+                        </a>
+
+                        <a href="#articles" class="button button-outline">
+                            Read Articles
+                        </a>
+
+                    </div>
+
+                    <div class="hero-trust">
+                        <span>AI Tools</span>
+                        <span>Technology</span>
+                        <span>Expert Guides</span>
+                    </div>
+
+                </div>
+
+
+                <!-- HERO VISUAL -->
+
+                <div class="hero-visual">
+
+                    <div class="visual-glow"></div>
+
+                    <div class="ai-orbit orbit-one"></div>
+                    <div class="ai-orbit orbit-two"></div>
+
+                    <div class="ai-center">
+                        <span>AI</span>
+                    </div>
+
+                    <div class="floating-card card-one">
+                        <span class="floating-icon">✦</span>
+                        <div>
+                            <strong>AI Innovation</strong>
+                            <small>Explore new possibilities</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card card-two">
+                        <span class="floating-icon purple-icon">⚡</span>
+                        <div>
+                            <strong>Smart Technology</strong>
+                            <small>Work smarter with AI</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card card-three">
+                        <span class="floating-icon">◈</span>
+                        <div>
+                            <strong>Future Ready</strong>
+                            <small>Learn something new</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SEARCH SECTION ================= -->
+
+        <section class="search-section">
+
+            <div class="container search-wrapper">
+
+                <div>
+                    <h2>What do you want to discover?</h2>
+                    <p>Search AI tools, tutorials and technology guides.</p>
+                </div>
+
+                <form class="search-box" id="searchForm">
+
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search AI tools, articles and guides..."
+                        aria-label="Search AI tools and articles">
+
+                    <button type="submit">
+                        Search
+                    </button>
+
+                </form>
+
+                <p class="search-message" id="searchMessage"
+                    aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        <section class="categories section-padding" id="categories">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">EXPLORE BY INTEREST</span>
+                        <h2>Discover AI Categories</h2>
+                        <p>Find the right AI technology for your needs.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <a href="#tools" class="category-card"
+                        data-category-link="writing">
+
+                        <div class="category-icon blue-bg">✎</div>
+                        <h3>AI Writing</h3>
+                        <p>Writing, content and productivity.</p>
+                        <span class="category-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="#tools" class="category-card"
+                        data-category-link="image">
+
+                        <div class="category-icon purple-bg">▧</div>
+                        <h3>AI Image</h3>
+                        <p>Image creation and graphic design.</p>
+                        <span class="category-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="#tools" class="category-card"
+                        data-category-link="video">
+
+                        <div class="category-icon pink-bg">▶</div>
+                        <h3>AI Video</h3>
+                        <p>Video generation and editing.</p>
+                        <span class="category-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="#tools" class="category-card"
+                        data-category-link="productivity">
+
+                        <div class="category-icon green-bg">⚡</div>
+                        <h3>Productivity</h3>
+                        <p>Automation and smarter workflows.</p>
+                        <span class="category-arrow">→</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= AI TOOLS ================= -->
+
+        <section class="tools-section section-padding" id="tools">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">DISCOVER THE BEST</span>
+                        <h2>Popular AI Tools</h2>
+                        <p>Explore useful artificial intelligence platforms.</p>
+                    </div>
+
+                    <a href="#tools" class="text-link">
+                        Explore All Tools →
+                    </a>
+
+                </div>
+
+
+                <div class="filter-buttons">
+
+                    <button class="filter-btn active"
+                        data-filter="all">All Tools</button>
+
+                    <button class="filter-btn"
+                        data-filter="writing">Writing</button>
+
+                    <button class="filter-btn"
+                        data-filter="image">Image</button>
+
+                    <button class="filter-btn"
+                        data-filter="video">Video</button>
+
+                    <button class="filter-btn"
+                        data-filter="productivity">Productivity</button>
+
+                </div>
+
+
+                <div class="tool-grid" id="toolGrid">
+
+                    <!-- TOOL 1 -->
+
+                    <article class="tool-card"
+                        data-category="writing"
+                        data-search="chatgpt writing chatbot openai assistant">
+
+                        <div class="tool-card-top">
+                            <div class="tool-logo chatgpt-logo">
+    <img src="images/chatgpt-Logo.svg" alt="ChatGPT Logo">
+</div>
+                            <span class="tool-tag">Writing</span>
+                        </div>
+
+                        <h3>ChatGPT</h3>
+
+                        <p>
+                            An AI assistant for writing, learning,
+                            brainstorming and everyday tasks.
+                        </p>
+
+                        <a href="tools/chatgpt.html">
+    Read Full Review →
+</a>
+
+                    </article>
+
+
+                    <!-- TOOL 2 -->
+
+        <article class="tool-card"
+         data-category="writing"
+         data-search="google gemini ai assistant google research writing chatbot">
+
+    <div class="tool-card-top">
+
+        <div class="tool-logo gemini-logo">
+            <svg viewBox="0 0 100 100"
+                 xmlns="http://www.w3.org/2000/svg"
+                 aria-label="Google Gemini logo">
+
+                <defs>
+                    <linearGradient id="gemHomeGradient"
+                        x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#4285F4"/>
+                        <stop offset="50%" stop-color="#9B72CB"/>
+                        <stop offset="100%" stop-color="#D96570"/>
+                    </linearGradient>
+                </defs>
+
+                <path fill="url(#gemHomeGradient)"
+                    d="M50 3 C55 29 71 45 97 50
+                       C71 55 55 71 50 97
+                       C45 71 29 55 3 50
+                       C29 45 45 29 50 3Z"/>
+            </svg>
+        </div>
+
+        <span class="tool-tag">Writing</span>
+
+    </div>
+
+    <h3>Google Gemini</h3>
+
+    <p>
+        Google's AI assistant for research, writing,
+        information, brainstorming and creative tasks.
+    </p>
+
+    <a href="tools/gemini.html">
+        Read Full Review →
+    </a>
+
+</article>
+
+
+                    <!-- TOOL 3 -->
+
+        <article class="tool-card"
+         data-category="image"
+         data-search="canva ai graphic design image generator templates magic studio">
+
+    <div class="tool-card-top">
+
+        <div class="tool-logo canva-logo">
+    <img src="images/canva-logo.svg" alt="Canva Logo">
+</div>
+
+        <span class="tool-tag">Image</span>
+
+    </div>
+
+    <h3>Canva</h3>
+
+    <p>
+        Create stunning graphics, social media posts,
+        presentations and AI-powered visual content.
+    </p>
+
+    <a href="tools/canva.html">
+        Read Full Review →
+    </a>
+
+</article>
+
+
+                    <!-- TOOL 4 -->
+
+        <article class="tool-card"
+         data-category="image"
+         data-search="adobe firefly ai image generator text to image photo editing generative fill">
+
+    <div class="tool-card-top">
+
+        <div class="tool-card-top">
+
+    <div class="tool-logo adobe-logo">
+        <img src="images/adobefirefly-logo.svg" alt="Adobe Firefly Logo">
+    </div>
+
+    <span class="tool-tag">Image</span>
+
+</div>
+
+    <h3>Adobe Firefly</h3>
+
+    <p>
+        Generate stunning AI images, edit photos,
+        remove objects and explore creative designs
+        with Adobe Firefly.
+    </p>
+
+    <a href="tools/firefly.html">
+        Read Full Review →
+    </a>
+
+</article>
+
+
+
+                    <!-- TOOL 5 -->
+
+   <a href="tools/runway.html"
+   class="tool-card"
+   data-category="video"
+   data-search="runway runway ai video generator text to video image to video video editing">
+
+  <div class="tool-logo runway-logo">
+    <img src="images/runway-logo.svg" alt="Runway Logo">
+</div>
+
+  <h3>Runway</h3>
+
+  <p>
+    Explore AI-powered video generation and creative video tools.
+    Generate videos from text and images, edit footage and bring
+    creative ideas to life.
+  </p>
+
+  <span class="tool-card-link">Explore Runway →</span>
+
+</a>
+
+
+
+                    <!-- TOOL 6 -->
+
+  <a href="tools/notion.html"
+   class="tool-card"
+   data-category="productivity"
+   data-search="notion notes projects workspace productivity task management documents collaboration">
+
+  <div class="tool-logo notion-logo">
+    <img src="images/notion-logo.svg" alt="Notion Logo">
+</div>
+
+  <h3>Notion</h3>
+
+  <p>
+    Organize notes, projects and work with an all-in-one workspace.
+    Manage tasks, documents, databases and team collaboration.
+  </p>
+
+  <span class="tool-card-link">Explore Notion →</span>
+
+</a>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURED ARTICLES ================= -->
+
+        <section class="articles-section section-padding" id="articles">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">LEARN SOMETHING NEW</span>
+                        <h2>Featured Articles</h2>
+                        <p>Practical guides to help you understand AI.</p>
+                    </div>
+
+                    <a href="blog/index.html" class="text-link">
+                        View All Articles →
+                    </a>
+
+                </div>
+
+
+                <div class="article-grid" id="articleGrid">
+
+
+                    <article class="article-card"
+                        data-search="best free ai tools beginners students productivity">
+
+                        <a href="blog/best-free-ai-tools.html"
+                            class="article-image article-image-one">
+
+                            <span>AI TOOLS</span>
+
+                        </a>
+
+                        <div class="article-content">
+
+                            <span class="article-category">AI TOOLS</span>
+
+                            <h3>
+                                <a href="blog/best-free-ai-tools.html">
+                                    Best Free AI Tools for Beginners
+                                </a>
+                            </h3>
+
+                            <p>
+                                Discover useful AI tools that can
+                                improve your everyday productivity.
+                            </p>
+
+                            <div class="article-meta">
+                                <span>Beginner Guide</span>
+                                <span>6 min read</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="article-card"
+                        data-search="chatgpt tutorial how to use artificial intelligence">
+
+                        <a href="blog/how-to-use-chatgpt.html"
+                            class="article-image article-image-two">
+
+                            <span>CHATGPT GUIDE</span>
+
+                        </a>
+
+                        <div class="article-content">
+
+                            <span class="article-category">TUTORIALS</span>
+
+                            <h3>
+                                <a href="blog/how-to-use-chatgpt.html">
+                                    How to Use ChatGPT: Beginner's Guide
+                                </a>
+                            </h3>
+
+                            <p>
+                                Learn practical ways to use ChatGPT
+                                for work, study and creativity.
+                            </p>
+
+                            <div class="article-meta">
+                                <span>Step-by-step</span>
+                                <span>8 min read</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="article-card"
+                        data-search="ai video generators video creation editing">
+
+                        <a href="blog/best-ai-video-tools.html"
+                            class="article-image article-image-three">
+
+                            <span>AI VIDEO</span>
+
+                        </a>
+
+                        <div class="article-content">
+
+                            <span class="article-category">AI VIDEO</span>
+
+                            <h3>
+                                <a href="blog/best-ai-video-tools.html">
+                                    Best AI Video Tools to Explore
+                                </a>
+                            </h3>
+
+                            <p>
+                                Explore modern platforms for AI
+                                video creation and editing.
+                            </p>
+
+                            <div class="article-meta">
+                                <span>Tool Review</span>
+                                <span>7 min read</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+                <p class="empty-message" id="articleEmpty" hidden>
+                    No matching articles found.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section class="about-section section-padding" id="about">
+
+            <div class="container about-container">
+
+                <div class="about-visual">
+                    <div class="about-symbol">AI</div>
+                    <div class="about-decoration">✦</div>
+                </div>
+
+                <div class="about-content">
+
+                    <span class="section-label">ABOUT OUR WEBSITE</span>
+
+                    <h2>Making Artificial Intelligence Easier for Everyone.</h2>
+
+                    <p>
+                        AI Tech Explorer is a technology-focused
+                        platform dedicated to helping people discover
+                        artificial intelligence, understand modern
+                        technology and explore useful digital tools.
+                    </p>
+
+                    <p>
+                        Our mission is to make AI knowledge easier
+                        to understand through practical tutorials,
+                        honest tool reviews and helpful guides.
+                    </p>
+
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact.aitechexplorer@gmail.com"
+   target="_blank"
+   class="button button-primary">
+    Email Us →
+</a>
+</a>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section section-padding" id="contact">
+
+    <div class="container">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Have questions, suggestions or collaboration ideas?
+            We'd love to hear from you!
+        </p>
+
+        
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact.aitechexplorer@gmail.com"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="button button-primary">
+    Email Us →
+</a>
+
+
+        <p>
+            contact.aitechexplorer@gmail.com
+        </p>
+
+    </div>
+
+</section>
+
+
+        <!-- ================= NEWSLETTER ================= -->
+
+        <section class="newsletter-section">
+
+            <div class="container newsletter-container">
+
+                <span class="newsletter-icon">✉</span>
+
+                <h2>Stay Ahead of the AI Revolution.</h2>
+
+                <p>
+                    Discover new AI tools, useful tutorials
+                    and technology updates.
+                </p>
+
+                <form class="newsletter-form" id="newsletterForm">
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email address"
+                        aria-label="Email address"
+                        required>
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+                <p class="newsletter-message" id="newsletterMessage"
+                    aria-live="polite">
+                    No spam. Just useful technology insights.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">AI</span>
+                    <span>Tech<span class="logo-highlight">Explorer</span></span>
+                </a>
+
+                <p>
+                    Explore artificial intelligence,
+                    discover useful tools and stay informed
+                    about the future of technology.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="#tools">AI Tools</a>
+                <a href="#articles">Articles</a>
+                <a href="#categories">Categories</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Company</h3>
+
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Legal</h3>
+
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="disclaimer.html">Disclaimer</a>
+                <a href="disclosure.html">Affiliate Disclosure</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 AI Tech Explorer. All rights reserved.
+            </p>
+
+            <p>Built to explore the future of technology.</p>
+
+        </div>
+
+    </footer>
+    <a href="mailto:contact.aitechexplorer@gmail.com">
+        contact.aitechexplorer@gmail.com
+    </a>
+
+</body>
+</html>
+</body>
+
+</html>
