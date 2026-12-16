@@ -491,7 +491,7 @@ button {
 }
 
 .section-heading p {
-    color: var(--muted);
+    color: #475569;
     font-size: 14px;
     margin-top: 10px;
 }
@@ -851,9 +851,10 @@ button {
 }
 
 .about-content p {
-    color: var(--muted);
+    color: #475569;
     font-size: 14px;
     margin-bottom: 17px;
+    line-height: 1.7;
 }
 
 .about-content .button {
@@ -946,6 +947,10 @@ button {
 
 .footer-logo {
     color: white;
+}
+
+.footer-logo .logo-highlight {
+    color: #ffffff;
 }
 
 .footer-brand p {
@@ -5284,8 +5289,9 @@ button {
 }
 
 .contact-section p {
-    color: #64748b;
+    color: #475569;
     margin-bottom: 20px;
+    line-height: 1.7;
 }
 
 .contact-section a {
@@ -5293,7 +5299,7 @@ button {
 }
 
 .about-email a {
-    color: #3159d9;
+    color: #2445a8;
     font-weight: 700;
 }
 
