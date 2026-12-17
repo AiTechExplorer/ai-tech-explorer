@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>AI Guides & Articles | AI Tech Explorer</title>
+  <title>AI Guides & Tutorials | AI Tech Explorer</title>
 
-  <meta name="description" content="Explore practical AI guides, tutorials and articles. Discover free AI tools, learn ChatGPT, and explore the best AI video tools in 2026.">
+  <meta name="description" content="Explore practical AI guides, beginner-friendly tutorials and useful articles. Discover free AI tools, learn ChatGPT and explore the best AI video tools in 2026.">
 
   <meta name="keywords" content="AI guides, AI tutorials, artificial intelligence articles, free AI tools, ChatGPT guide, AI video tools">
 
@@ -17,22 +17,22 @@
   <link rel="canonical" href="https://aitechexplorer.github.io/ai-tech-explorer/blog/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="AI Guides & Articles | AI Tech Explorer">
-  <meta property="og:description" content="Explore practical AI guides, tutorials and articles about artificial intelligence tools and technology.">
+  <meta property="og:title" content="AI Guides & Tutorials | AI Tech Explorer">
+  <meta property="og:description" content="Explore practical AI guides, beginner-friendly tutorials and useful articles about artificial intelligence.">
   <meta property="og:url" content="https://aitechexplorer.github.io/ai-tech-explorer/blog/">
   <meta property="og:image" content="https://aitechexplorer.github.io/ai-tech-explorer/images/best-free-ai-tools.jpg">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI Guides & Articles | AI Tech Explorer">
-  <meta name="twitter:description" content="Explore practical AI guides, tutorials and articles.">
+  <meta name="twitter:title" content="AI Guides & Tutorials | AI Tech Explorer">
+  <meta name="twitter:description" content="Discover practical AI guides, tutorials and useful AI tools.">
   <meta name="twitter:image" content="https://aitechexplorer.github.io/ai-tech-explorer/images/best-free-ai-tools.jpg">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "AI Guides & Articles",
-    "description": "AI guides, tutorials and articles about artificial intelligence tools and technology.",
+    "name": "AI Guides and Tutorials",
+    "description": "Practical AI guides, tutorials and articles about artificial intelligence tools and technology.",
     "url": "https://aitechexplorer.github.io/ai-tech-explorer/blog/",
     "publisher": {
       "@type": "Organization",
@@ -70,12 +70,30 @@
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
       background: #f4f7fc;
       color: #263244;
       line-height: 1.7;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 10px;
+      background: white;
+      color: #172554;
+      padding: 10px 15px;
+      z-index: 1000;
+    }
+
+    .skip-link:focus {
+      left: 10px;
     }
 
     header {
@@ -98,6 +116,7 @@
     header a {
       color: #9edcff;
       text-decoration: none;
+      font-weight: bold;
     }
 
     header a:hover {
@@ -118,12 +137,13 @@
     .intro h2 {
       color: #172554;
       font-size: 30px;
-      margin-bottom: 8px;
+      margin: 0 0 8px;
     }
 
     .intro p {
       color: #5b677a;
-      margin: 0;
+      margin: 0 auto;
+      max-width: 750px;
     }
 
     .articles {
@@ -138,6 +158,8 @@
       overflow: hidden;
       box-shadow: 0 4px 18px rgba(0,0,0,.06);
       transition: transform .2s ease, box-shadow .2s ease;
+      display: flex;
+      flex-direction: column;
     }
 
     .article:hover {
@@ -148,12 +170,16 @@
     .article img {
       display: block;
       width: 100%;
-      height: 190px;
+      height: auto;
+      aspect-ratio: 16 / 9;
       object-fit: cover;
     }
 
     .article-content {
       padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
     }
 
     .article h3 {
@@ -166,6 +192,7 @@
     .article p {
       color: #5b677a;
       margin: 0 0 18px;
+      flex-grow: 1;
     }
 
     .article a {
@@ -173,9 +200,37 @@
       color: #1769aa;
       font-weight: bold;
       text-decoration: none;
+      align-self: flex-start;
     }
 
     .article a:hover {
+      text-decoration: underline;
+    }
+
+    .more-guides {
+      margin-top: 45px;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .more-guides h2 {
+      color: #172554;
+      margin-top: 0;
+    }
+
+    .more-guides p {
+      color: #5b677a;
+    }
+
+    .more-guides a {
+      color: #1769aa;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .more-guides a:hover {
       text-decoration: underline;
     }
 
@@ -220,7 +275,17 @@
       }
 
       .article img {
-        height: 200px;
+        aspect-ratio: 16 / 9;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .article {
+        transition: none;
       }
     }
   </style>
@@ -228,73 +293,111 @@
 
 <body>
 
+<a class="skip-link" href="#main-content">Skip to content</a>
+
 <header>
-  <h1>AI Tech Explorer</h1>
-  <p>AI Guides, Tutorials & Technology Articles</p>
+  <h1>AI Guides & Tutorials</h1>
+  <p>Explore Artificial Intelligence, Discover Useful Tools and Learn Something New.</p>
   <a href="../index.html">← Back to Homepage</a>
 </header>
 
-<main>
+<main id="main-content">
 
   <section class="intro">
     <h2>Latest AI Articles</h2>
-    <p>Explore practical guides, discover useful AI tools and learn how to use artificial intelligence more effectively.</p>
+    <p>
+      Explore practical AI guides, discover useful tools and learn how to use
+      artificial intelligence for writing, creativity, productivity and more.
+      Our beginner-friendly tutorials make AI easier to understand and use.
+    </p>
   </section>
 
-  <section class="articles" aria-label="Latest AI articles">
+  <section class="articles" aria-label="AI guides and articles">
 
     <article class="article">
       <img
         src="../images/best-free-ai-tools.jpg"
-        alt="Collection of the best free artificial intelligence tools"
-        loading="lazy"
+        alt="Collection of useful free artificial intelligence tools"
+        width="800"
+        height="450"
+        loading="eager"
+        fetchpriority="high"
       >
 
       <div class="article-content">
         <h3>15 Best Free AI Tools You Should Try in 2026</h3>
-        <p>Discover useful AI tools that can help with writing, designing, productivity and more.</p>
-        <a href="best-free-ai-tools.html">Read Article →</a>
+        <p>
+          Discover 15 useful AI tools for writing, research, image creation,
+          video production and everyday productivity.
+        </p>
+        <a href="best-free-ai-tools.html">Read Full Article →</a>
       </div>
     </article>
 
     <article class="article">
       <img
         src="../images/how-to-use-chatgpt.jpg"
-        alt="ChatGPT beginner guide and tutorial"
+        alt="Beginner-friendly ChatGPT guide and tutorial"
+        width="800"
+        height="450"
         loading="lazy"
       >
 
       <div class="article-content">
         <h3>How to Use ChatGPT: Complete Beginner's Guide</h3>
-        <p>Learn how to get started with ChatGPT, write better prompts and use AI more effectively.</p>
-        <a href="how-to-use-chatgpt.html">Read Article →</a>
+        <p>
+          Learn how to get started with ChatGPT, write better prompts
+          and use AI for learning, work and everyday tasks.
+        </p>
+        <a href="how-to-use-chatgpt.html">Read Full Article →</a>
       </div>
     </article>
 
     <article class="article">
       <img
         src="../images/best-ai-video-tools.jpg"
-        alt="AI video creation and editing tools"
+        alt="AI video generation and editing tools"
+        width="800"
+        height="450"
         loading="lazy"
       >
 
       <div class="article-content">
         <h3>15 Best AI Video Tools in 2026</h3>
-        <p>Explore AI video generators and editing platforms for creating engaging video content.</p>
-        <a href="best-ai-video-tools.html">Read Article →</a>
+        <p>
+          Explore AI video generators and editing platforms
+          for creating engaging videos, animations and visual content.
+        </p>
+        <a href="best-ai-video-tools.html">Read Full Article →</a>
       </div>
     </article>
 
+  </section>
+
+  <section class="more-guides">
+    <h2>Explore More on AI Tech Explorer</h2>
+    <p>
+      Want to discover more AI software and helpful resources?
+      Explore our AI tools collection and learn about useful technology.
+    </p>
+    <p>
+      <a href="../index.html#tools">Explore AI Tools →</a>
+    </p>
   </section>
 
 </main>
 
 <footer>
   <p>© 2026 AI Tech Explorer. All rights reserved.</p>
-  <a href="../index.html">Home</a>
-  <a href="../about.html">About</a>
-  <a href="../contact.html">Contact</a>
-  <a href="../privacy-policy.html">Privacy Policy</a>
+
+  <nav aria-label="Footer navigation">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#tools">AI Tools</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../privacy-policy.html">Privacy Policy</a>
+    <a href="../disclaimer.html">Disclaimer</a>
+  </nav>
 </footer>
 
 </body>
