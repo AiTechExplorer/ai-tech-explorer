@@ -85,7 +85,9 @@ function filterTools(category) {
 
     });
 
+    if (toolEmpty) {
     toolEmpty.hidden = visibleCount !== 0;
+}
 
     // Update selected filter button
 
