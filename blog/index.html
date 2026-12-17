@@ -4,12 +4,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>AI Guides & Articles | AI Tech Explorer</title>
-  <meta name="description" content="Explore AI guides, tutorials, and articles about the latest artificial intelligence tools and technology.">
+
+  <meta name="description" content="Explore practical AI guides, tutorials and articles. Discover free AI tools, learn ChatGPT, and explore the best AI video tools in 2026.">
+
+  <meta name="keywords" content="AI guides, AI tutorials, artificial intelligence articles, free AI tools, ChatGPT guide, AI video tools">
+
+  <meta name="author" content="AI Tech Explorer">
+  <meta name="robots" content="index, follow">
+
   <link rel="canonical" href="https://aitechexplorer.github.io/ai-tech-explorer/blog/">
 
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Guides & Articles | AI Tech Explorer">
+  <meta property="og:description" content="Explore practical AI guides, tutorials and articles about artificial intelligence tools and technology.">
+  <meta property="og:url" content="https://aitechexplorer.github.io/ai-tech-explorer/blog/">
+  <meta property="og:image" content="https://aitechexplorer.github.io/ai-tech-explorer/images/best-free-ai-tools.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Guides & Articles | AI Tech Explorer">
+  <meta name="twitter:description" content="Explore practical AI guides, tutorials and articles.">
+  <meta name="twitter:image" content="https://aitechexplorer.github.io/ai-tech-explorer/images/best-free-ai-tools.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "AI Guides & Articles",
+    "description": "AI guides, tutorials and articles about artificial intelligence tools and technology.",
+    "url": "https://aitechexplorer.github.io/ai-tech-explorer/blog/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Tech Explorer",
+      "url": "https://aitechexplorer.github.io/ai-tech-explorer/"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "15 Best Free AI Tools You Should Try in 2026",
+          "url": "https://aitechexplorer.github.io/ai-tech-explorer/blog/best-free-ai-tools.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Use ChatGPT: Complete Beginner's Guide",
+          "url": "https://aitechexplorer.github.io/ai-tech-explorer/blog/how-to-use-chatgpt.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "15 Best AI Video Tools in 2026",
+          "url": "https://aitechexplorer.github.io/ai-tech-explorer/blog/best-ai-video-tools.html"
+        }
+      ]
+    }
+  }
+  </script>
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
@@ -17,44 +77,155 @@
       color: #263244;
       line-height: 1.7;
     }
+
     header {
       background: #101b35;
       color: white;
       text-align: center;
-      padding: 35px 20px;
+      padding: 40px 20px;
     }
-    header h1 { margin-bottom: 5px; }
-    header a { color: #9edcff; text-decoration: none; }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+    }
+
+    header p {
+      margin: 0 0 15px;
+      color: #d5e1f5;
+    }
+
+    header a {
+      color: #9edcff;
+      text-decoration: none;
+    }
+
+    header a:hover {
+      text-decoration: underline;
+    }
+
     main {
-      max-width: 1000px;
+      max-width: 1100px;
       margin: 40px auto;
       padding: 20px;
     }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .intro h2 {
+      color: #172554;
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .intro p {
+      color: #5b677a;
+      margin: 0;
+    }
+
     .articles {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 22px;
+      gap: 25px;
     }
+
     .article {
       background: white;
-      padding: 25px;
-      border-radius: 12px;
+      border-radius: 14px;
+      overflow: hidden;
       box-shadow: 0 4px 18px rgba(0,0,0,.06);
+      transition: transform .2s ease, box-shadow .2s ease;
     }
-    .article h2 { color: #172554; font-size: 21px; }
+
+    .article:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 24px rgba(0,0,0,.10);
+    }
+
+    .article img {
+      display: block;
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .article-content {
+      padding: 22px;
+    }
+
+    .article h3 {
+      color: #172554;
+      font-size: 21px;
+      line-height: 1.4;
+      margin: 0 0 12px;
+    }
+
+    .article p {
+      color: #5b677a;
+      margin: 0 0 18px;
+    }
+
     .article a {
+      display: inline-block;
       color: #1769aa;
       font-weight: bold;
       text-decoration: none;
     }
-    .article a:hover { text-decoration: underline; }
+
+    .article a:hover {
+      text-decoration: underline;
+    }
+
     footer {
       text-align: center;
-      padding: 25px;
+      padding: 25px 15px;
       color: #657184;
+      background: #fff;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #1769aa;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 30px 15px;
+      }
+
+      header h1 {
+        font-size: 27px;
+      }
+
+      main {
+        margin: 20px auto;
+        padding: 15px;
+      }
+
+      .intro h2 {
+        font-size: 25px;
+      }
+
+      .articles {
+        grid-template-columns: 1fr;
+      }
+
+      .article img {
+        height: 200px;
+      }
     }
   </style>
 </head>
+
 <body>
 
 <header>
@@ -64,35 +235,66 @@
 </header>
 
 <main>
-  <h1>Latest AI Articles</h1>
-  <p>Explore our guides to discover useful AI tools and learn how to use them.</p>
 
-  <div class="articles">
+  <section class="intro">
+    <h2>Latest AI Articles</h2>
+    <p>Explore practical guides, discover useful AI tools and learn how to use artificial intelligence more effectively.</p>
+  </section>
+
+  <section class="articles" aria-label="Latest AI articles">
 
     <article class="article">
-      <h2>15 Best Free AI Tools You Should Try in 2026</h2>
-      <p>Discover useful AI tools that can help with writing, designing, productivity and more.</p>
-      <a href="best-free-ai-tools.html">Read Article →</a>
+      <img
+        src="../images/best-free-ai-tools.jpg"
+        alt="Collection of the best free artificial intelligence tools"
+        loading="lazy"
+      >
+
+      <div class="article-content">
+        <h3>15 Best Free AI Tools You Should Try in 2026</h3>
+        <p>Discover useful AI tools that can help with writing, designing, productivity and more.</p>
+        <a href="best-free-ai-tools.html">Read Article →</a>
+      </div>
     </article>
 
     <article class="article">
-      <h2>How to Use ChatGPT: Complete Beginner's Guide</h2>
-      <p>Learn how to get started with ChatGPT, write prompts and use AI more effectively.</p>
-      <a href="how-to-use-chatgpt.html">Read Article →</a>
+      <img
+        src="../images/how-to-use-chatgpt.jpg"
+        alt="ChatGPT beginner guide and tutorial"
+        loading="lazy"
+      >
+
+      <div class="article-content">
+        <h3>How to Use ChatGPT: Complete Beginner's Guide</h3>
+        <p>Learn how to get started with ChatGPT, write better prompts and use AI more effectively.</p>
+        <a href="how-to-use-chatgpt.html">Read Article →</a>
+      </div>
     </article>
 
     <article class="article">
-      <h2>15 Best AI Video Tools in 2026</h2>
-      <p>Explore AI video generators and editing platforms for creating engaging video content.</p>
-      <a href="best-ai-video-tools.html">Read Article →</a>
+      <img
+        src="../images/best-ai-video-tools.jpg"
+        alt="AI video creation and editing tools"
+        loading="lazy"
+      >
+
+      <div class="article-content">
+        <h3>15 Best AI Video Tools in 2026</h3>
+        <p>Explore AI video generators and editing platforms for creating engaging video content.</p>
+        <a href="best-ai-video-tools.html">Read Article →</a>
+      </div>
     </article>
 
-  </div>
+  </section>
+
 </main>
 
 <footer>
   <p>© 2026 AI Tech Explorer. All rights reserved.</p>
   <a href="../index.html">Home</a>
+  <a href="../about.html">About</a>
+  <a href="../contact.html">Contact</a>
+  <a href="../privacy-policy.html">Privacy Policy</a>
 </footer>
 
 </body>
