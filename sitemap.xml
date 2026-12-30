@@ -1,10 +1,10 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/</loc>
   </url>
@@ -12,35 +12,49 @@
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/best-free-ai-tools.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/how-to-use-chatgpt.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/best-ai-video-tools.html</loc>
+  </url>
+  <url>
+    <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/best-google-gemini-guide-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/google-flow-ai-guide-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/claude-ai-beginners-guide-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/grok-ai-guide-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/perplexity-ai-beginners-guide-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/ai-agents-guide-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://aitechexplorer.github.io/ai-tech-explorer/blog/best-ai-detection-tools-2026.html</loc>
   </url>
 
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/tools/chatgpt.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/tools/gemini.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/tools/canva.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/tools/firefly.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/tools/runway.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/tools/notion.html</loc>
   </url>
@@ -48,19 +62,15 @@
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/privacy-policy.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/about.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/contact.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/disclaimer.html</loc>
   </url>
-
   <url>
     <loc>https://aitechexplorer.github.io/ai-tech-explorer/disclosure.html</loc>
   </url>
